@@ -1,0 +1,9 @@
+description: "Design research for a Go module for August and Yale smart locks: what the devices offer and the ways into them. Nothing is built yet."
+topics:
+  - august
+  - go
+  - golang
+  - home-automation
+  - smart-home
+  - smart-lock
+  - yale
